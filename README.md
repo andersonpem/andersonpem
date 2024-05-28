@@ -1,4 +1,4 @@
-<h3 align="center">Versatile PHP Developer & Passionate Musician | Embracing Nature's Beauty | Lisbon-based | Crafting Harmonious Web Solutions | DevOps enthusiast</h3>
+<h3 align="center">Versatile PHP Developer & Passionate Musician | Embracing Nature's Beauty | Crafting Harmonious Web Solutions | DevOps enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=andersonpem&label=Profile%20views&color=0e75b6&style=flat" alt="andersonpem" /> </p>
 
@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://twitter.com/andersonpem" target="blank"><img src="https://img.shields.io/twitter/follow/andersonpem?logo=twitter&style=for-the-badge" alt="andersonpem" /></a> </p>
 
-- 🔭 I’m currently employed :)
+- 🔭 I work with open source projects and software solutions at Phillarmonic Software.
 
 - 🌱 I’m currently learning **Go, Kubernetes**
 
