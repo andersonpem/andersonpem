@@ -8,9 +8,9 @@
 
 - 🔭 I work with open source projects and software solutions at Phillarmonic Software.
 
-- 🌱 I’m currently learning **Go, Kubernetes**
+- 🌱 I’m currently learning **Kubernetes**
 
-- 👯 I’m looking to collaborate on **PHP, Docker and Go projects**
+- 👯 I’m looking to collaborate on **Go, Python, PHP, Typescript, Docker and other types of projects**
 
 - 🤝 I’m looking for help with **<blank for now>**
 
