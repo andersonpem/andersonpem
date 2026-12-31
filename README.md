@@ -13,6 +13,7 @@ I have a habit of building tools to solve problems I run into while building oth
 | [Drun](https://github.com/phillarmonic/drun)                | Define project tasks once and run them locally or in CI.                                                              |
 | [Concertalis](https://github.com/concertalis/concertalis)   | Build Go applications with a modular framework and inspect the service container from the CLI.                        |
 | [Parlando](https://github.com/phillarmonic/parlando-lsp)    | Build a language server in Go to bring features like code completion to your editor.                                  |
+| [gopher-textmate](https://github.com/andersonpem/gopher-textmate) | Add syntax highlighting to terminal apps using TextMate grammars in pure Go, without cgo. |
 | [mcpdev](https://github.com/phillarmonic/mcpdev)            | Debug MCP servers and test their tools in CI.                                                                         |
 | [mcpinstall](https://github.com/phillarmonic/mcpinstall)    | Add install and uninstall commands to a Go MCP server so users can configure it in their coding agents.               |
 | [lspdev](https://github.com/phillarmonic/lspdev)            | Check a language server against the LSP specification and catch regressions in CI.                                    |
