@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-labelledby="title">
+  <title id="title">Hi, I'm Andy. Software engineer and musician.</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="0.4">
+      <stop stop-color="#101625"/>
+      <stop offset="1" stop-color="#173448"/>
+    </linearGradient>
+    <linearGradient id="staff">
+      <stop stop-color="#8eddd4" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#8eddd4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8eddd4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="200" rx="18" fill="url(#sky)"/>
+  <g font-family="Verdana, sans-serif">
+    <text x="44" y="97" fill="#f8fafc" font-size="58" font-weight="bold">Hi, I'm Andy<tspan fill="#ffbc80">.</tspan></text>
+    <text x="47" y="142" fill="#9ce7de" font-size="24">Software engineer and musician</text>
+  </g>
+  <g transform="rotate(-8 680 100)">
+    <path d="M480 72H820M480 86H820M480 100H820M480 114H820M480 128H820" stroke="url(#staff)" stroke-width="2"/>
+    <g fill="#ffbc80">
+      <ellipse cx="584" cy="114" rx="11" ry="7" transform="rotate(-20 584 114)"/>
+      <ellipse cx="645" cy="93" rx="11" ry="7" transform="rotate(-20 645 93)"/>
+      <path d="M591 114V59L655 37V93H651V49L595 68V114Z"/>
+    </g>
+    <path d="M699 107V72M719 121V58M739 135V86M759 114V65" fill="none" stroke="#9ce7de" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M832 80L810 100L832 120M873 68L849 132M890 80L912 100L890 120" fill="none" stroke="#ffbc80" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
